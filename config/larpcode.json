@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "project": "LarpCode",
+  "upstream_repo": "Tazmyan/LarpCode",
+  "source_asset_pattern": "https://github.com/Tazmyan/LarpCode/releases/download/v{ver}/larpcode-linux-arm64",
+  "sha256sums_url_pattern": "https://github.com/Tazmyan/LarpCode/releases/download/v{ver}/SHA256SUMS",
+  "opencode_base": "2.3.0",
+  "build_bun": "1.4.4",
+  "notes": "Registry of upstream LarpCode CLI release assets that ship a linux-arm64 binary (the graft source for the Termux port). sha256 values are taken from the official per-release SHA256SUMS asset. v1.0.0 and v1.0.1 were Windows-only (no linux-arm64 asset) and are intentionally absent. Add a new entry only after checking the upstream SHA256SUMS and running the pipeline (make transplant VER=<ver>).",
+  "releases": {
+    "1.1.1": {
+      "date": "2026-12-24",
+      "asset": "larpcode-linux-arm64",
+      "sha256": "4723fa7c78dd7ab1307b47eddba6ae2ce52c0abf73b97c42aab14cb0670f0eef",
+      "verified": {
+        "pipeline": "sandbox evidence-only --no-execve (evidence/sandbox-1.1.1/)",
+        "format": "section",
+        "layout": "52",
+        "bun_base": "1.4.4"
+      }
+    },
+    "1.1.0": {
+      "date": "2026-12-23",
+      "asset": "larpcode-linux-arm64",
+      "sha256": "aff52d42e312693f193e736e00c3ba0a7d96074a6ac975b37b37bd996df7e4db"
+    },
+    "1.0.2": {
+      "date": "2026-12-11",
+      "asset": "larpcode-linux-arm64",
+      "sha256": "9f539d1b9d90df4d58783b9b044c5f4508fe4cef7a47513df176c2a51199a883"
+    }
+  }
+}
