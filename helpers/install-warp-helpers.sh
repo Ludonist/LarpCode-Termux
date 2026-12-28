@@ -39,7 +39,7 @@ TMP="$(mktemp -d "${TMPDIR:-$PREFIX/tmp}/warp-helpers.XXXXXX")"
 fetch() { # name version url sha256 kind
   _name="$1"; _ver="$2"; _url="$3"; _sha="$4"; _kind="$5"
   say "downloading $_name $_ver..."
-  curl -fsSL --retry 3 -o "TMP/$_name.download" "$_url" || die "download failed: $_name"
+  curl -fsSL --retry 3 -o "$TMP/$_name.download" "$_url" || die "download failed: $_name"
   _actual="$(sha256sum "$TMP/$_name.download" | cut -d' ' -f1)"
   [ "$_actual" = "$_sha" ] || die "$_name sha256 mismatch: expected $_sha, got $_actual"
   say "$_name sha256 OK"

@@ -47,7 +47,7 @@ PY="$(command -v python3 || command -v python || true)"
 
 VERSION="${1:-${LARPCODE_TERMUX_VERSION:-}}"
 if [ -z "$VERSION" ]; then
-  VERSION="$($PY - "$DEFAULT_VERSION" <<'PY' 2>/dev/null || echo "$DEFAULT_VERSION"
+  VERSION="$("$PY" - "$DEFAULT_VERSION" <<'PY' 2>/dev/null || echo "$DEFAULT_VERSION"
 import json, sys, urllib.request
 reg = json.load(urllib.request.urlopen(
     "https://raw.githubusercontent.com/Ludonist/LarpCode-termux/main/config/larpcode.json",
@@ -155,7 +155,7 @@ fi
 
 # ---------------------------------------------------------------- 3. smoke test
 say "smoke test: larpcode --version"
-if OUT="$($BIN_DIR/larpcode --version 2>&1)"; then
+if OUT="$("$BIN_DIR/larpcode" --version 2>&1)"; then
   printf '%s\n' "$OUT"
   case "$OUT" in
     *"$VERSION"*) say "version string matches: OK";;
