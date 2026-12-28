@@ -1,0 +1,6 @@
+{
+  "target": "1.4.4",
+  "url_pattern": "https://github.com/oven-sh/bun/releases/download/bun-v{ver}/bun-linux-aarch64-android.zip",
+  "min_base_for_section": "1.4.0",
+  "notes": "LarpCode is a fork of opencode >= 2.x and is compiled with bun 1.4.4, so every LarpCode release ships the .bun section-format module graph and must be grafted onto a >= 1.4 android Bun base (plain-offset size-mode). The base is pinned to the exact compiler version (bun@1.4.4 in LarpCode's package.json) for maximum graph compatibility. The legacy trailer format (opencode <= 1.3.x) is not used by any LarpCode release."
+}
