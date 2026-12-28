@@ -1,0 +1,11 @@
+# Build artifacts (never commit)
+artifacts/
+dist/
+downloads/
+*.tmp
+__pycache__/
+*.pyc
+
+# Editor / OS noise
+.DS_Store
+*.swp
